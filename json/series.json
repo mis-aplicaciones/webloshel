@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": 1795490378,
+  "updatedAt": 1796952511,
   "series": {
     "2004": {
       "seasons": {
@@ -1112,10 +1112,6 @@
                 "provider": "json"
               },
               {
-                "url": "https://unlimplay.com/f/embed/tv/tt34809853/1/1",
-                "provider": "json"
-              },
-              {
                 "url": "https://playlatinsrc.co/custom/serial/tt34809853/1/1?lang=latino",
                 "provider": "json"
               }
@@ -1176,10 +1172,6 @@
                 "provider": "embed"
               },
               {
-                "url": "https://unlimplay.com/f/embed/tv/tt28230655/1/1",
-                "provider": "json"
-              },
-              {
                 "url": "https://playlatinsrc.co/custom/serial/tt28230655/1/1?lang=latino",
                 "provider": "json"
               }
@@ -1203,10 +1195,6 @@
               },
               {
                 "url": "https://archive.org/serve/perfect-crown-season-1-episode-4-2026-webdl-1776530259.mp-4_202604/Lk21.DE-Perfect-Crown-Season-1-Episode-4-2026-WEBDL-1776530259.mp4",
-                "provider": "json"
-              },
-              {
-                "url": "https://unlimplay.com/f/embed/tv/tt39333617/1/1",
                 "provider": "json"
               },
               {
@@ -1300,10 +1288,6 @@
                 "provider": "embed"
               },
               {
-                "url": "https://unlimplay.com/f/embed/tv/tt27042206/1/1",
-                "provider": "json"
-              },
-              {
                 "url": "https://playlatinsrc.co/custom/serial/tt27042206/1/1?lang=latino",
                 "provider": "json"
               }
@@ -1324,10 +1308,6 @@
               {
                 "url": "https://fastream.to/embed-bnjar1bcafgb.html",
                 "provider": "embed"
-              },
-              {
-                "url": "https://unlimplay.com/f/embed/tv/tt5622316/1/1",
-                "provider": "json"
               },
               {
                 "url": "https://dr0pstream.com/e/6949qct78e2i",
@@ -1351,10 +1331,6 @@
         "1": {
           "episodes": {
             "1": [
-              {
-                "url": "https://unlimplay.com/f/embed/tv/tt22248376/1/1",
-                "provider": "json"
-              },
               {
                 "url": "https://playlatinsrc.co/custom/serial/tt22248376/1/1?lang=latino",
                 "provider": "json"
@@ -1382,10 +1358,6 @@
                 "provider": "embed"
               },
               {
-                "url": "https://unlimplay.com/f/embed/tv/tt42543947/1/1",
-                "provider": "json"
-              },
-              {
                 "url": "https://playlatinsrc.co/custom/serial/tt42543947/1/1?lang=latino",
                 "provider": "json"
               }
@@ -1399,10 +1371,6 @@
         "1": {
           "episodes": {
             "1": [
-              {
-                "url": "https://unlimplay.com/f/embed/tv/tt32896333/1/1",
-                "provider": "json"
-              },
               {
                 "url": "https://playlatinsrc.co/custom/serial/tt32896333/1/1?lang=latino",
                 "provider": "json"
@@ -1427,10 +1395,6 @@
               },
               {
                 "url": "https://archive.org/serve/when-life-gives-you-tangerines/When-Life-Gives-You-Tangerines_S01E01_Spring-in-a-Heartbeat.mp4",
-                "provider": "json"
-              },
-              {
-                "url": "https://unlimplay.com/f/embed/tv/tt26471411/1/1",
                 "provider": "json"
               },
               {
@@ -1506,10 +1470,6 @@
                 "provider": "embed"
               },
               {
-                "url": "https://unlimplay.com/f/embed/tv/tt0417299/1/1",
-                "provider": "json"
-              },
-              {
                 "url": "https://playlatinsrc.co/custom/serial/tt0417299/1/1?lang=latino",
                 "provider": "json"
               }
@@ -1528,10 +1488,6 @@
                 "provider": "json"
               },
               {
-                "url": "https://unlimplay.com/f/embed/tv/tt36988358/1/1",
-                "provider": "json"
-              },
-              {
                 "url": "https://playlatinsrc.co/custom/serial/tt36988358/1/1?lang=latino",
                 "provider": "json"
               }
@@ -1545,10 +1501,6 @@
         "1": {
           "episodes": {
             "1": [
-              {
-                "url": "https://unlimplay.com/f/embed/tv/tt0388629/1/1",
-                "provider": "json"
-              },
               {
                 "url": "https://playlatinsrc.co/custom/serial/tt0388629/1/1?lang=latino",
                 "provider": "json"
@@ -1566,10 +1518,6 @@
               {
                 "url": "https://fastream.to/embed-4oum3texu24o.html",
                 "provider": "embed"
-              },
-              {
-                "url": "https://unlimplay.com/f/embed/tv/tt11126994/1/1",
-                "provider": "json"
               },
               {
                 "url": "https://playlatinsrc.co/custom/serial/tt11126994/1/1?lang=latino",
@@ -3665,6 +3613,236 @@
               },
               {
                 "url": "https://fastream.to/embed-bt6hflmnbcph.html",
+                "provider": "embed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "75219": {
+      "seasons": {
+        "1": {
+          "episodes": {
+            "1": [
+              {
+                "url": "https://fastream.to/embed-kq5isfrlvnon.html",
+                "provider": "embed"
+              }
+            ],
+            "2": [
+              {
+                "url": "https://fastream.to/embed-qfie87nkjkv6.html",
+                "provider": "embed"
+              }
+            ],
+            "3": [
+              {
+                "url": "https://fastream.to/embed-qf4j2palu7yy.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-6crua3b2s6sz.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-xarx1ykxxf5u.html",
+                "provider": "embed"
+              }
+            ],
+            "4": [
+              {
+                "url": "https://fastream.to/embed-b2hou1znb3ek.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-z9npm2fr0n9t.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-g4op7uupb2vt.html",
+                "provider": "embed"
+              }
+            ],
+            "5": [
+              {
+                "url": "https://fastream.to/embed-w3a064lc5gb5.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-tiurq8oeg2i7.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-vs4c8os961bo.html",
+                "provider": "embed"
+              }
+            ],
+            "6": [
+              {
+                "url": "https://fastream.to/embed-zcwsmzyc5k1y.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-skr81da4q41l.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-hd3i9oruoqxc.html",
+                "provider": "embed"
+              }
+            ],
+            "7": [
+              {
+                "url": "https://fastream.to/embed-r7nwjx2r53ve.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-nsmhsga6mali.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-32dek42ilpvi.html",
+                "provider": "embed"
+              }
+            ],
+            "8": [
+              {
+                "url": "https://fastream.to/embed-rqkludiwtdh1.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-ixvfs976isr1.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-e0qcaglevibs.html",
+                "provider": "embed"
+              }
+            ],
+            "9": [
+              {
+                "url": "https://fastream.to/embed-lw8rm8h90hof.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-xwnzg4qe20xa.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-stmykadphhtb.html",
+                "provider": "embed"
+              }
+            ],
+            "10": [
+              {
+                "url": "https://fastream.to/embed-ayqfcxz4nml5.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-ppk4yvj8u7g8.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-6ih1cy3hcmgn.html",
+                "provider": "embed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "1416": {
+      "seasons": {
+        "1": {
+          "episodes": {
+            "1": [
+              {
+                "url": "https://fastream.to/embed-kwse53jikezu.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-fojebwlpitkh.html",
+                "provider": "embed"
+              }
+            ],
+            "2": [
+              {
+                "url": "https://fastream.to/embed-hx920if7qlnf.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-g18s3y8f4y5e.html",
+                "provider": "embed"
+              }
+            ],
+            "3": [
+              {
+                "url": "https://fastream.to/embed-2bkiu3bdqj73.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-9f2n1tipky35.html",
+                "provider": "embed"
+              }
+            ],
+            "4": [
+              {
+                "url": "https://fastream.to/embed-dbzbvose9xn2.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-jb7u3joogb0a.html",
+                "provider": "embed"
+              }
+            ],
+            "5": [
+              {
+                "url": "https://fastream.to/embed-rj2r4q75r5yq.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-f4nosuo43obc.html",
+                "provider": "embed"
+              }
+            ],
+            "6": [
+              {
+                "url": "https://fastream.to/embed-0njbh242iaqv.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-iiy6l1vxkagw.html",
+                "provider": "embed"
+              }
+            ],
+            "7": [
+              {
+                "url": "https://fastream.to/embed-yluzcjjmdh0h.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-n5aft5kucztu.html",
+                "provider": "embed"
+              }
+            ],
+            "8": [
+              {
+                "url": "https://fastream.to/embed-enqnigggpl25.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-w8mkxg8fwfjw.html",
+                "provider": "embed"
+              }
+            ],
+            "9": [
+              {
+                "url": "https://fastream.to/embed-rsvauj0sruye.html",
+                "provider": "embed"
+              },
+              {
+                "url": "https://fastream.to/embed-8ar2weq80iik.html",
                 "provider": "embed"
               }
             ]

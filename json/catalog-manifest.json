@@ -1,14 +1,14 @@
 {
   "manifestSchemaVersion": 1,
-  "catalogCommit": "42cf238c2044107d4264097303550e1188c83aa6",
+  "catalogCommit": "a50ee2c541fed657b3567c11d77defd8a15b76f8",
   "movies": {
     "path": "json/movies.json",
-    "sizeBytes": 73646,
-    "sha256": "89daaf0252636b2e61fe7ddcbfbc5391d36d57994a1924c0ad507774bf7a5d2a"
+    "sizeBytes": 91845,
+    "sha256": "b1ddff41c9af9ae646d679eab13671c7ae1f5bc36dc9335f2e01e81ae1b83f7a"
   },
   "series": {
     "path": "json/series.json",
     "sizeBytes": 152990,
-    "sha256": "ae1efc641e8d4e0c87dcbb20da358b5d6ee9fbedd7f90e1ec9115f04c4b7ac55"
+    "sha256": "747ea635ae1fd92d773eaef1ff58d1138104ddb0f5bbf34f6199e70ffe58342e"
   }
 }
